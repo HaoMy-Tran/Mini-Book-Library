@@ -25,10 +25,39 @@ A step-by-step framework for tackling problems of any size, inspired by the appr
 **Author:** International Institute of Business Analysis (IIBA)
 
 The industry-standard reference for the business analysis profession. It defines six knowledge areas, along with the tasks, techniques, and underlying competencies that business analysts use to deliver value. The guide is also the foundation for IIBA certifications such as CCBA and CBAP. Best suited for business analysts, product owners, and anyone preparing for a BA certification.
-<br>
 
+### 5. Cracked It! How to Solve Big Problems and Sell Solutions Like Top Strategy Consultants
+**Author:** Bernard Garrette, Corey Phelps, Olivier Sibony
 
-<i> (to be continued) </i>
+A practical guide to the way elite consultants frame and solve complex problems. The book breaks problem-solving into four steps: define the problem, diagnose its causes, design a solution, and sell it to the people who must act on it. It draws on real cases and shows how common biases can derail even smart teams. Ideal for managers, consultants, students, and anyone who has to turn a messy business challenge into a clear, persuasive recommendation
+
+### 6. Market Research in Practice: An Introduction to Gaining Greater Market Insight
+**Author:** Paul Hague, Julia Cupman, Matthew Harrison, and others
+
+A clear, hands-on introduction to market research that covers the full process, from defining the research question to designing studies, collecting data, and presenting findings. It explains both qualitative and quantitative methods, along with sampling, questionnaire design, and how to interpret results, with practical examples throughout. Ideal for marketers, students, and business owners who want to understand customers better and base decisions on real evidence
+
+### 7. Matchmakers: The New Economics of Multisided Platforms
+**Author:** David S. Evans, Richard Schmalensee
+
+An accessible look at the businesses that connect two or more groups of users, such as Uber, Airbnb, Visa, and Google. The authors explain the economics behind these platforms: how to solve the "chicken-and-egg" problem of attracting both sides, how to price for each group, and why some platforms thrive while others fail. Ideal for founders, strategists, investors, and anyone who wants to understand how platform businesses work and compete
+
+### 8. On Writing Well: The Classic Guide to Writing Nonfiction
+**Author:** William Zinsser
+
+A timeless guide to clear, concise, and human nonfiction writing. Zinsser champions simplicity, cutting clutter, and writing with a natural voice, and he applies these principles to different forms, including interviews, travel writing, memoirs, and business writing. Ideal for students, professionals, journalists, and anyone who wants their writing to be sharper and easier to read
+
+### 9. The Pyramid Principle: Logic in Writing and Thinking
+**Author:** Barbara Minto
+
+A foundational method for structuring ideas and communicating them clearly. Minto teaches you to lead with the answer, group supporting points logically, and arrange them in a pyramid so readers grasp your message quickly. The book is widely used in consulting for reports, presentations, and emails. Ideal for consultants, analysts, managers, and anyone who needs to write or present with logic and impact.
+
+### 10. The Ultimate Hitchhiker's Guide to the Galaxy
+**Author:** Douglas Adams
+
+A comic science fiction classic that follows Arthur Dent, who is swept off Earth moments before its demolition and into a madcap journey across the universe with his alien friend Ford Prefect. The collection brings together all five novels in the series, packed with absurd humor, sharp satire, and memorable characters like Marvin the Paranoid Android. <br>
+Elon Musk has cited it as a favorite and an influence on how he thinks about big questions. Ideal for anyone who loves witty, imaginative storytelling, and a good reminder to never forget your towel.
+
+<i>(to be continued ...) </i>
 
 ## 📌 Disclaimer
 
