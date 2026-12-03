@@ -2,7 +2,6 @@
 
 A personal collection of e-books I find interesting and worth sharing. There's no fixed theme here: the topics are diverse, and I simply add books that I enjoy or learn something from. If any of them catches your eye, feel free to download and read.
 
----
 
 ## 📖 Book List
 
