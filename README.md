@@ -32,7 +32,7 @@ A classic introduction to systems thinking that explains how complex systems beh
 
 ### 3. Bulletproof Problem Solving: The One Skill That Changes Everything
 <p align="left">
-    <img width="100" height="125" alt="image" src="https://github.com/user-attachments/assets/b493be3f-744b-474b-8d06-38a0da7302e2" />
+    <img width="120" height="150" alt="image" src="https://github.com/user-attachments/assets/b493be3f-744b-474b-8d06-38a0da7302e2" />
 </p>
 
 **Authors:** Charles Conn, Robert McLean
@@ -50,7 +50,7 @@ A practical guide to the way elite consultants frame and solve complex problems.
 
 ### 5. Market Research in Practice: An Introduction to Gaining Greater Market Insight
 <p align="left">
-    <img width="100" height="141" alt="image" src="https://github.com/user-attachments/assets/10f84ad4-21bb-4adf-93af-87431d10786a" />
+    <img width="106.3" height="150" alt="image" src="https://github.com/user-attachments/assets/10f84ad4-21bb-4adf-93af-87431d10786a" />
 </p>
 
 **Author:** Paul Hague, Julia Cupman, Matthew Harrison, and others
@@ -102,6 +102,56 @@ Elon Musk has cited it as a favorite and an influence on how he thinks about big
 **Author:** Chris Voss, Tahl Raz
 
 A practical guide to negotiation from a former FBI lead hostage negotiator. Voss introduces techniques such as tactical empathy, mirroring, labeling, and calibrated questions, showing how to uncover what the other side really wants and steer the conversation without confrontation. It uses real hostage cases alongside business examples to show how the methods work in everyday deals, salary talks, and disagreements. Ideal for managers, salespeople, founders, and anyone who wants to negotiate with more confidence and get better outcomes.
+
+### 11. Good Charts: The HBR Guide to Making Smarter, More Persuasive Data Visualizations
+<p align="left">
+    <img width="190.4" height="150" alt="image" src="https://github.com/user-attachments/assets/7cff98f2-3132-4cdc-b505-613a2a8d51cc" />
+</p>
+
+**Author:** Scott Berinato
+
+A practical guide to designing charts that communicate clearly and persuade. Berinato offers a simple framework for deciding what to show, from sketching an idea to choosing the right chart type and refining the design. It also covers how to present data in meetings and reports, with before-and-after examples. Ideal for managers, analysts, marketers, and anyone who needs to turn numbers into a convincing visual story
+
+### 12. Regression Analysis by Example
+<p align="left">
+    <img width="100" height="150.66" alt="image" src="https://github.com/user-attachments/assets/43134880-c14a-4f0b-8044-d743c8255f8f" />
+</p>
+
+**Author:** Samprit Chatterjee, Ali S. Hadi
+
+A hands-on introduction to regression, one of the most widely used tools in statistics and data analysis. The book teaches through real datasets, covering simple and multiple regression, model diagnostics, multicollinearity, variable selection, and logistic regression, with an emphasis on checking assumptions and interpreting results. Ideal for students, analysts, researchers, and anyone who wants to build and evaluate statistical models with confidence.
+
+### 13. Storytelling with Data: A Data Visualization Guide for Business Professionals
+<p align="left">
+    <img width="120" height="150" alt="image" src="https://github.com/user-attachments/assets/a9db1299-0980-492c-8496-6c43fe4eb21d" />
+</p>
+
+**Author:** Cole Nussbaumer Knaflic
+
+A guide to turning raw data into clear, compelling communication. Knaflic walks through understanding your audience and context, choosing effective visuals, cutting clutter, directing attention, and building a story around the data, with many before-and-after makeovers. It requires no design background and works with everyday tools like Excel. Ideal for business professionals, analysts, and anyone who presents data to decision makers.
+
+### 14. The Signal and the Noise: Why So Many Predictions Fail, But Some Don't
+<p align="left">
+    <img width="97.4" height="150" alt="image" src="https://github.com/user-attachments/assets/50800269-df81-4b58-bbd0-78c19aeaacf1" />
+</p>
+
+**Author:** Nate Silver
+
+An engaging look at the art and science of prediction, from the author who became known for forecasting elections. Silver examines successes and failures in fields such as weather, earthquakes, economics, politics, poker, and baseball, and explains how thinking probabilistically in the Bayesian way helps separate meaningful patterns from random noise. Ideal for analysts, investors, journalists, and anyone who wants to make better judgments under uncertainty.
+
+### 15. The Great Mental Models, Volume 1: General Thinking Concepts
+<p align="left">
+    <img width="99.3" height="150" alt="image" src="https://github.com/user-attachments/assets/2f6289aa-e455-47ed-bf2b-fad331548455" />
+</p>
+
+**Author:** Shane Parrish, Rhiannon Beaubien
+
+A practical guide to better thinking through a set of mental models, which are simple frameworks for understanding how the world works. The book explains nine core models, including the map is not the territory, circle of competence, first principles thinking, thought experiments, second-order thinking, probabilistic thinking, inversion, Occam's razor, and Hanlon's razor. Each comes with clear examples that show how to avoid common reasoning errors and make sounder decisions. Ideal for managers, founders, students, and anyone who wants to think more clearly and decide better under uncertainty.
+
+
+
+
+
 
 <i>(to be continued ...) </i>
 
