@@ -2,6 +2,13 @@
 
 A personal collection of e-books I find interesting and worth sharing. There's no fixed theme here: the topics are diverse, and I simply add books that I enjoy or learn something from. If any of them catches your eye, feel free to download and read.
 
+### 📌 Disclaimer
+
+These materials are shared **for educational and personal reference purposes only**. All rights belong to the original authors and publishers. If you find the books valuable, please consider buying a copy to support the authors. If you are a rights holder and would like any content removed, please open an issue or contact me and I will take it down promptly.
+
+
+Have a book recommendation? Feel free to open an issue or submit a pull request.<br>
+If you find this repo useful, consider giving it a star!
 
 ## 📖 Book List
 
@@ -56,16 +63,11 @@ A foundational method for structuring ideas and communicating them clearly. Mint
 A comic science fiction classic that follows Arthur Dent, who is swept off Earth moments before its demolition and into a madcap journey across the universe with his alien friend Ford Prefect. The collection brings together all five novels in the series, packed with absurd humor, sharp satire, and memorable characters like Marvin the Paranoid Android. <br>
 Elon Musk has cited it as a favorite and an influence on how he thinks about big questions. Ideal for anyone who loves witty, imaginative storytelling, and a good reminder to never forget your towel.
 
+### 11. Never Split the Difference: Negotiating As If Your Life Depended On It
+**Author:** Chris Voss, Tahl Raz
+
+A practical guide to negotiation from a former FBI lead hostage negotiator. Voss introduces techniques such as tactical empathy, mirroring, labeling, and calibrated questions, showing how to uncover what the other side really wants and steer the conversation without confrontation. It uses real hostage cases alongside business examples to show how the methods work in everyday deals, salary talks, and disagreements. Ideal for managers, salespeople, founders, and anyone who wants to negotiate with more confidence and get better outcomes.
+
 <i>(to be continued ...) </i>
 
-## 📌 Disclaimer
 
-These materials are shared **for educational and personal reference purposes only**. All rights belong to the original authors and publishers. If you find the books valuable, please consider buying a copy to support the authors. If you are a rights holder and would like any content removed, please open an issue or contact me and I will take it down promptly.
-
-## 🤝 Contributing
-
-Have a book recommendation? Feel free to open an issue or submit a pull request.
-
-## ⭐ Support
-
-If you find this repo useful, consider giving it a star!
